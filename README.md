@@ -25,8 +25,5 @@ The essay follows the question through Newtonian gravity, Mercury's orbit and co
 
 Both pieces also work offline. Download the repository, extract it and open `Story.html` in a browser.
 
-## A question for readers
-
-Can you describe an observation that would distinguish the proposed process from ordinary rest-phase evolution? A concrete example, a counterexample or a correction to a calculation would all be welcome. Please mention the section and the assumption you're testing.
 
 *This project grew out of conversations between rad and Astra, the name rad uses for ChatGPT. Astra narrates the story. The essay includes the assumptions, worked examples and references behind it.*
